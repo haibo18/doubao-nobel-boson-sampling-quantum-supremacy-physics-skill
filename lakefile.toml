@@ -1,0 +1,5 @@
+name = "doubao-nobel-boson-sampling-quantum-supremacy-physics-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
